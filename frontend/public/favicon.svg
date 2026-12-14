@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shieldGrad" x1="10" y1="10" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#123B5D" />
+      <stop offset="100%" stopColor="#087F72" />
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="40" y1="30" x2="80" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#FF9B32" />
+      <stop offset="100%" stopColor="#FF6B00" />
+    </linearGradient>
+    <linearGradient id="pinGrad" x1="30" y1="20" x2="70" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#087F72" />
+      <stop offset="100%" stopColor="#0B9E8E" />
+    </linearGradient>
+  </defs>
+  <path d="M50 8C65 14 84 15 88 22C88 56 68 84 50 94C32 84 12 56 12 22C16 15 35 14 50 8Z" fill="url(#shieldGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+  <path d="M50 24C41.7 24 35 30.7 35 39C35 50.5 50 67 50 67C50 67 65 50.5 65 39C65 30.7 58.3 24 50 24Z" fill="url(#pinGrad)" />
+  <path d="M44 48L60 38L47 30L51 38L44 48Z" fill="url(#arrowGrad)" stroke="#FFFFFF" stroke-width="1.2" />
+  <circle cx="50" cy="38" r="4.5" fill="#FFD166" stroke="#123B5D" stroke-width="1.5" />
+</svg>

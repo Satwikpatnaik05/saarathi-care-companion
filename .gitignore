@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+frontend/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local SQLite database & runtime backups
+backend/saarathi.db
+backend/saarathi.db-wal
+backend/saarathi.db-shm
+backend/saarathi.db.bak
+backend/saarathi.db.backup
+
+# Runtime user/provider KYC uploads
+backend/uploads/
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
